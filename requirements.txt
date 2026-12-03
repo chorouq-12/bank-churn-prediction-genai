@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+yfinance
+anthropic   # optionnel (Partie 3, modèle de langage)
